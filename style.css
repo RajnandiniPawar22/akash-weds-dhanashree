@@ -566,7 +566,7 @@ body {
 
 .main-header::before,
 .main-header::after {
-    content: "❈  ✦  ❈  ✦  ❈  ✦  ❈";
+    content: "❈  ✦  ❈  ✦  ❈";
     display: block;
     color: #c49a45;
     font-size: 22px;
