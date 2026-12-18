@@ -1,0 +1,947 @@
+
+/* =================================
+   1. BASIC SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --maroon: #581526;
+    --deep-maroon: #35101c;
+    --gold: #c49a50;
+    --light-gold: #e8ce91;
+    --cream: #fff8e9;
+    --dark-text: #4a2028;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f8f0df;
+    background-image:
+        radial-gradient(circle at 10% 15%,
+        rgba(194, 151, 75, 0.12) 2px,
+        transparent 3px),
+        radial-gradient(circle at 90% 85%,
+        rgba(194, 151, 75, 0.12) 2px,
+        transparent 3px);
+    background-size: 35px 35px;
+    color: #54202a;
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+
+/* =================================
+   2. MAIN HEADER
+================================= */
+
+
+.main-header {
+    position: relative;
+    overflow: hidden;
+    padding: 35px 15px;
+    color: #f9edcf;
+    background: linear-gradient(
+        135deg,
+        #4d101d,
+        #791f30,
+        #4d101d
+    );
+    border-top: 7px solid #c69a45;
+    border-bottom: 7px solid #c69a45;
+    box-shadow: 0 5px 15px rgba(70, 20, 25, 0.25);
+}
+
+.main-header h1 {
+    color: #f3d58c;
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.main-header h1 span {
+    color: #e7b94f;
+}
+
+.main-header p {
+    color: #f5d995;
+    font-size: 20px;
+}
+
+.main-header h2 {
+    color: #fff0d0;
+    letter-spacing: 3px;
+}
+
+
+.main-header::before,
+.main-header::after {
+    content: "✧";
+    position: absolute;
+    top: 45%;
+    color: var(--gold);
+    font-size: 35px;
+}
+
+.main-header::before {
+    left: 8%;
+}
+
+.main-header::after {
+    right: 8%;
+}
+
+.main-header p {
+    font-size: 20px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.main-header h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    color: #f4d99b;
+    text-shadow: 0 3px 12px #16070b;
+}
+
+.main-header h1 span {
+    color: #e6a0a0;
+}
+
+.main-header h2 {
+    margin-top: 12px;
+    font-size: 23px;
+    font-weight: normal;
+    letter-spacing: 5px;
+}
+
+/* =================================
+   3. MAIN INVITATION
+================================= */
+
+.hero {
+    padding: 75px 20px;
+    background:
+        radial-gradient(ellipse at center, #fffdf5 0%, #f7e8c9 75%),
+        var(--cream);
+}
+
+.hero-decoration {
+    position: relative;
+    max-width: 1050px;
+    margin: auto;
+    padding: 65px 25px;
+    border: 8px double var(--gold);
+    outline: 1px solid #9d7135;
+    outline-offset: 8px;
+    background:
+        linear-gradient(90deg, #fff8e9, #fffdf6, #fff8e9);
+    box-shadow: 0 15px 45px #6b45252b;
+    overflow: hidden;
+}
+
+/* Decorative corners */
+
+.hero-decoration::before,
+.hero-decoration::after {
+    content: "❖";
+    position: absolute;
+    color: var(--gold);
+    font-size: 45px;
+}
+
+.hero-decoration::before {
+    top: 12px;
+    left: 18px;
+}
+
+.hero-decoration::after {
+    bottom: 12px;
+    right: 18px;
+}
+
+.hero-decoration > p:first-child {
+    color: var(--maroon);
+    font-size: 23px;
+    letter-spacing: 5px;
+}
+
+.hero-decoration > h2 {
+    margin: 22px 0;
+    font-size: 25px;
+    color: var(--dark-text);
+    font-weight: normal;
+}
+
+/* Couple photo integrated into arch */
+
+.couple-frame {
+    position: relative;
+    width: min(78%, 620px);
+    margin: 35px auto;
+    padding: 12px;
+    border: 5px double var(--gold);
+    border-radius: 48% 48% 12px 12px;
+    background: linear-gradient(145deg, #f7e6b8, #fffdf5, #b58a43);
+    box-shadow:
+        0 0 0 5px #fff8e9,
+        0 0 0 8px var(--gold),
+        0 15px 35px #4c1b252b;
+    overflow: hidden;
+}
+
+.couple-frame img {
+    display: block;
+    width: 100%;
+    max-height: 650px;
+    object-fit: cover;
+    border-radius: 46% 46% 8px 8px;
+}
+
+.hero-decoration > h1 {
+    color: var(--maroon);
+    font-size: clamp(35px, 5vw, 55px);
+    margin: 25px 0;
+}
+
+.hero-decoration > h1 + p {
+    font-size: 21px;
+    line-height: 1.9;
+    margin: 18px 0;
+}
+
+.hero-decoration h3 {
+    color: var(--maroon);
+    font-size: 23px;
+    margin: 12px 0;
+}
+
+/* =================================
+   4. EVENTS INTRODUCTION
+================================= */
+
+.events-intro {
+    padding: 90px 20px 65px;
+    background: var(--deep-maroon);
+    color: var(--light-gold);
+    border-top: 6px double var(--gold);
+    border-bottom: 6px double var(--gold);
+}
+
+.events-intro > p:first-child {
+    font-size: 20px;
+    letter-spacing: 4px;
+}
+
+.events-intro h1 {
+    font-size: clamp(35px, 5vw, 52px);
+    margin: 18px 0;
+    color: #f4d99b;
+}
+
+.events-intro > p:last-child {
+    font-size: 19px;
+}
+
+/* =================================
+   5. COMMON EVENT DESIGN
+================================= */
+
+.event-section {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+    max-width: 1250px;
+    margin: 85px auto;
+    padding: 45px;
+    border: 5px double var(--gold);
+    box-shadow: 0 15px 40px #4c1b251c;
+    overflow: hidden;
+}
+
+.event-photo {
+    flex: 1;
+    min-width: 0;
+    position: relative;
+    padding: 10px;
+    border: 3px solid var(--gold);
+    background: #fff5df;
+}
+
+.event-photo img {
+    display: block;
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+}
+
+.event-content {
+    flex: 1;
+    padding: 25px;
+}
+
+.event-content > p:first-child {
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.event-content h1 {
+    font-size: clamp(34px, 4vw, 48px);
+    margin: 20px 0;
+}
+
+.event-content h2 {
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.event-content p {
+    font-size: 19px;
+    line-height: 2;
+}
+
+.event-content h3 {
+    margin-top: 22px;
+    font-size: 22px;
+}
+
+/* =================================
+   6. MEHENDI THEME
+================================= */
+
+.mehendi-section {
+    background:
+        radial-gradient(ellipse at center, #f8f0d9, #e7e4c9);
+    border-color: #9b8146;
+}
+
+.mehendi-section .event-content h1,
+.mehendi-section .event-content h2 {
+    color: #405c3b;
+}
+
+.mehendi-section .event-content > p:first-child {
+    color: #7a6435;
+}
+
+/* =================================
+   7. HALDI THEME
+================================= */
+
+.haldi-section {
+    flex-direction: row-reverse;
+    background:
+        radial-gradient(ellipse at center, #fff6d8, #f5dfaa);
+}
+
+.haldi-section .event-content h1,
+.haldi-section .event-content h2 {
+    color: #9a5914;
+}
+
+.haldi-section .event-content > p:first-child {
+    color: #a46a20;
+}
+
+/* =================================
+   8. WEDDING THEME
+================================= */
+
+.wedding-section {
+    background:
+        radial-gradient(ellipse at center, #fff7e9, #ead4b1);
+}
+
+.wedding-section .event-content h1,
+.wedding-section .event-content h2 {
+    color: var(--maroon);
+}
+
+.wedding-section .event-content > p:first-child {
+    color: #8a5d2d;
+}
+
+/* =================================
+   9. COUNTDOWN
+================================= */
+
+.countdown-section {
+    padding: 85px 20px;
+    color: var(--light-gold);
+    background:
+        radial-gradient(ellipse at top, #72243b, transparent 70%),
+        linear-gradient(135deg, #35101c, #54172a);
+    border-top: 6px double var(--gold);
+    border-bottom: 6px double var(--gold);
+}
+
+.countdown-section > p {
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+
+.countdown-section h1 {
+    font-size: clamp(32px, 5vw, 50px);
+    margin: 25px 0 40px;
+    color: #f4d99b;
+}
+
+#countdown {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+#countdown div {
+    min-width: 120px;
+    padding: 22px 15px;
+    border: 2px solid var(--gold);
+    background: #ffffff0c;
+}
+
+#countdown span {
+    display: block;
+    font-size: 40px;
+    color: #fff0c6;
+}
+
+#countdown div p {
+    margin-top: 8px;
+    font-size: 18px;
+}
+
+/* =================================
+   10. VENUE
+================================= */
+
+.venue-section {
+    padding: 85px 20px;
+    background: #f7ebd4;
+    border-bottom: 5px double var(--gold);
+}
+
+.venue-section > p:first-child {
+    font-size: 20px;
+    color: #76502c;
+}
+
+.venue-section h1 {
+    font-size: 45px;
+    margin: 20px 0 30px;
+    color: var(--maroon);
+}
+
+.venue-section h2 {
+    font-size: 27px;
+    color: #795329;
+    margin-bottom: 20px;
+}
+
+.venue-section > p:last-child {
+    font-size: 19px;
+    line-height: 2;
+}
+
+/* =================================
+   11. FOOTER
+================================= */
+
+.footer {
+    padding: 65px 20px;
+    color: var(--light-gold);
+    background: var(--deep-maroon);
+}
+
+.footer h1 {
+    font-size: 42px;
+    color: #f4d99b;
+    margin-bottom: 18px;
+}
+
+.footer p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.footer h2 {
+    margin-top: 25px;
+    font-size: 28px;
+}
+
+/* =================================
+   12. MOBILE RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 750px) {
+
+    .main-header {
+        padding: 40px 15px;
+    }
+
+    .main-header::before {
+        left: 3%;
+    }
+
+    .main-header::after {
+        right: 3%;
+    }
+
+    .main-header h2 {
+        font-size: 17px;
+        letter-spacing: 3px;
+    }
+
+    .hero {
+        padding: 45px 18px;
+    }
+
+    .hero-decoration {
+        padding: 45px 15px;
+    }
+
+    .couple-frame {
+        width: 90%;
+    }
+
+    .event-section,
+    .haldi-section {
+        flex-direction: column;
+        margin: 45px 15px;
+        padding: 22px;
+        gap: 20px;
+    }
+
+    .event-photo,
+    .event-content {
+        width: 100%;
+    }
+
+    .event-photo img {
+        height: auto;
+        max-height: 430px;
+    }
+
+    .event-content {
+        padding: 20px 8px;
+    }
+
+    #countdown {
+        gap: 10px;
+    }
+
+    #countdown div {
+        min-width: 105px;
+    }
+
+    .venue-section h2 {
+        font-size: 22px;
+    }
+
+    .footer h1 {
+        font-size: 32px;
+    }
+}
+
+
+/* ROYAL MAHARASHTRIAN DECORATION */
+
+.main-header {
+    position: relative;
+    overflow: hidden;
+    border-top: 5px solid #c49a45;
+    border-bottom: 5px solid #c49a45;
+    padding: 35px 15px;
+}
+
+.main-header::before,
+.main-header::after {
+    content: "❈  ✦  ❈  ✦  ❈  ✦  ❈";
+    display: block;
+    color: #c49a45;
+    font-size: 22px;
+    letter-spacing: 6px;
+    margin: 12px auto;
+}
+
+.hero {
+    position: relative;
+    margin: 35px 20px;
+    padding: 35px 15px;
+    border: 2px solid #c49a45;
+    outline: 1px solid #c49a45;
+    outline-offset: 5px;
+}
+
+.hero::before,
+.hero::after {
+    content: "❈";
+    position: absolute;
+    color: #c49a45;
+    font-size: 35px;
+}
+
+.hero::before {
+    top: 5px;
+    left: 10px;
+}
+
+.hero::after {
+    bottom: 5px;
+    right: 10px;
+}
+
+.events-intro {
+    border-top: 2px solid #c49a45;
+    border-bottom: 2px solid #c49a45;
+    padding: 25px 10px;
+}
+
+/* ROYAL EVENT DECORATION */
+
+.event-section {
+    margin: 45px 25px;
+    padding: 30px;
+    border: 2px solid #c69a45;
+    outline: 1px solid #c69a45;
+    outline-offset: 5px;
+    border-radius: 5px;
+    box-shadow: 0 8px 22px rgba(75, 30, 25, 0.12);
+}
+
+.mehendi-section {
+    background: #f1ead8;
+}
+
+.haldi-section {
+    background: #f8edcf;
+}
+
+.wedding-section {
+    background: #f2e1d8;
+}
+
+.event-content h1 {
+    color: #741d2c;
+}
+
+.event-content h2 {
+    color: #a77b35;
+}
+
+/* GOLDEN IMAGE FRAME */
+
+.event-photo img {
+    border: 5px solid #c69a45;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(70, 30, 20, 0.2);
+}
+
+/* VENUE PHOTO DESIGN */
+
+.venue-photo {
+    max-width: 750px;
+    margin: 25px auto;
+    padding: 8px;
+    border: 3px solid #c69a45;
+    border-radius: 12px;
+    background: #fff8e9;
+    box-shadow: 0 8px 25px rgba(75, 30, 25, 0.2);
+}
+
+.venue-photo img {
+    display: block;
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.venue-section h2 {
+    color: #741d2c;
+    margin-top: 25px;
+}
+
+@media (max-width: 600px) {
+    .venue-photo img {
+        height: 230px;
+    }
+}
+
+/* GOOGLE MAPS BUTTON */
+
+.location-button {
+    display: inline-block;
+    margin: 20px auto;
+    padding: 14px 30px;
+    background: linear-gradient(
+        135deg,
+        #741d2c,
+        #4d101d
+    );
+    color: #f9e5b5;
+    text-decoration: none;
+    font-size: 17px;
+    border: 2px solid #c69a45;
+    border-radius: 30px;
+    box-shadow: 0 5px 15px rgba(75, 20, 25, 0.2);
+    transition: 0.3s;
+}
+
+.location-button:hover {
+    background: #c69a45;
+    color: #4d101d;
+    transform: translateY(-3px);
+}
+
+/* WELCOME SCREEN */
+
+.welcome-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(
+        135deg,
+        #4d101d,
+        #791f30,
+        #4d101d
+    );
+    transition: opacity 0.8s ease,
+                visibility 0.8s ease;
+}
+
+.welcome-screen.hide {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.welcome-card {
+    width: 100%;
+    max-width: 550px;
+    padding: 45px 20px;
+    background: #f8f0df;
+    border: 5px double #c69a45;
+    outline: 2px solid #c69a45;
+    outline-offset: 7px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+}
+
+.ganesh-text {
+    color: #741d2c;
+    font-size: 22px;
+}
+
+.welcome-decoration {
+    color: #bd9142;
+    font-size: 30px;
+    margin: 20px;
+}
+
+.welcome-subtitle {
+    color: #9b7132;
+    font-size: 20px;
+}
+
+.welcome-card h1 {
+    color: #741d2c;
+    font-size: 38px;
+}
+
+.welcome-card h1 span {
+    color: #bd9142;
+}
+
+.welcome-card h2 {
+    color: #8e6330;
+}
+
+.welcome-date {
+    color: #741d2c;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.welcome-card button {
+    margin-top: 20px;
+    padding: 14px 30px;
+    color: #fff0d0;
+    background: #741d2c;
+    border: 2px solid #c69a45;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.welcome-card button:hover {
+    background: #c69a45;
+    color: #4d101d;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 500px) {
+    .welcome-card h1 {
+        font-size: 29px;
+    }
+
+    .welcome-card {
+        padding: 35px 12px;
+    }
+}
+
+
+/* SCROLL REVEAL ANIMATION */
+
+.events-intro,
+.event-section,
+.countdown-section,
+.venue-section,
+.footer {
+    opacity: 0;
+    transform: translateY(45px);
+    transition: opacity 1s ease,
+                transform 1s ease;
+}
+
+.events-intro.show,
+.event-section.show,
+.countdown-section.show,
+.venue-section.show,
+.footer.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* MOBILE ANIMATION */
+
+@media (prefers-reduced-motion: reduce) {
+    .events-intro,
+    .event-section,
+    .countdown-section,
+    .venue-section,
+    .footer {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+.music-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+    background: #741d2c;
+    color: #f9e5b5;
+    border: 2px solid #c69a45;
+    border-radius: 30px;
+    padding: 12px 18px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .main-header {
+        padding: 25px 10px;
+    }
+
+    .main-header h1 {
+        font-size: 30px;
+    }
+
+    .main-header h2 {
+        font-size: 20px;
+        letter-spacing: 1px;
+    }
+
+    .hero {
+        margin: 20px 12px;
+        padding: 20px 10px;
+    }
+
+    .hero-decoration h2 {
+        font-size: 21px;
+    }
+
+    .couple-frame {
+        max-width: 85%;
+        margin: auto;
+    }
+
+    .event-section {
+        flex-direction: column;
+        margin: 30px 15px;
+        padding: 18px;
+        gap: 20px;
+    }
+
+    .event-photo,
+    .event-content {
+        width: 100%;
+    }
+
+    .event-photo img {
+        width: 100%;
+        height: auto;
+    }
+
+    #countdown {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .venue-photo img {
+        height: 230px;
+    }
+
+    .venue-section {
+        padding: 25px 12px;
+    }
+
+    .footer h1 {
+        font-size: 27px;
+    }
+
+    .music-button {
+        bottom: 12px;
+        right: 12px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .main-header h1 {
+        font-size: 25px;
+    }
+
+    .welcome-card h1 {
+        font-size: 26px;
+    }
+
+    #countdown span {
+        font-size: 24px;
+    }
+
+}
+
