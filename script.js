@@ -1,8 +1,8 @@
 
 // Wedding Date: 24 January 2027
-// Wedding Time: 11:50 AM
+// Wedding Time: 12:27 PM
 
-const weddingDate = new Date("2027-01-24T11:50:00+05:30").getTime();
+const weddingDate = new Date("2027-01-24T12:27:00+05:30").getTime();
 
 function updateCountdown() {
 
@@ -105,4 +105,3 @@ function toggleMusic() {
     }
 
 }
-
